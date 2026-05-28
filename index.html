@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firdos Banu — Full Stack Developer & ML Engineer</title>
+  <meta name="description" content="Portfolio of Firdos Banu — Full Stack Developer, Python Engineer, and Machine Learning enthusiast. Building efficient, user-focused applications and AI-powered solutions.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">FB</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#focus" class="nav-link" data-section="focus">Focus</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#work" class="nav-link" data-section="work">Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light / dark">
+        <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#focus" class="mob-link">Focus</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#work" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-tag fade-up" style="--d:0ms">
+        <span class="tag-dot"></span>
+        Mysuru, India — Open to Opportunities
+      </div>
+      <h1 class="hero-headline fade-up" style="--d:120ms">
+        Building <em>intelligent</em><br>full-stack solutions.
+      </h1>
+      <p class="hero-sub fade-up" style="--d:240ms">
+        I am Firdos Banu — a Computer Science Engineering student passionate about Full Stack Development, Python, and Machine Learning. I transform ideas into practical, real-world applications that make a difference.
+      </p>
+      <div class="hero-cta fade-up" style="--d:360ms">
+        <a href="#work" class="cta-primary">View Projects</a>
+        <a href="#contact" class="cta-secondary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-photo-col fade-up" style="--d:200ms">
+      <img src="WhatsApp Image 2026-05-28 at 11.32.34 AM.jpeg" alt="Firdos Banu">
+    </div>
+    <div class="hero-stats fade-up" style="--d:480ms">
+      <div class="stat">
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Projects</div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Internships</div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <div class="stat-num">8.86</div>
+        <div class="stat-label">CGPA</div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <div class="stat-num">B.E.</div>
+        <div class="stat-label">CS &amp; Design</div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll-cue" aria-label="Scroll down">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19,12 12,19 5,12"/></svg>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section bg-alt" id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-media reveal-left">
+          <div class="about-photo-wrap">
+            <img src="WhatsApp Image 2026-05-28 at 11.28.00 AM.jpeg" alt="Firdos Banu" class="about-photo">
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-label">About</div>
+          <h2 class="section-title">Turning complex problems into purposeful digital products.</h2>
+          <div class="title-rule"></div>
+          <p class="about-text">
+            I'm an innovative, solutions-driven Computer Science Engineering student with a strong passion for Full Stack Development, Python, and Machine Learning. I specialize in building efficient, user-focused applications that bridge intelligent backend systems with clean, accessible frontends.
+          </p>
+          <p class="about-text">
+            Known for analytical thinking, adaptability, and a collaborative mindset — I continuously explore modern technologies to create impactful software solutions that serve real users, not just to demonstrate technology.
+          </p>
+          <div class="about-grid-facts">
+            <div class="fact">
+              <div class="fact-key">Education</div>
+              <div class="fact-val">Mysore University School of Engineering</div>
+            </div>
+            <div class="fact">
+              <div class="fact-key">Degree</div>
+              <div class="fact-val">B.E. Computer Science &amp; Design — 8.86 CGPA</div>
+            </div>
+            <div class="fact">
+              <div class="fact-key">Focus</div>
+              <div class="fact-val">Full Stack Development &amp; Machine Learning</div>
+            </div>
+            <div class="fact">
+              <div class="fact-key">Interests</div>
+              <div class="fact-val">Innovation, Photography, Traveling, AI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS / OPEN TO WORK -->
+  <section class="section otw-section" id="focus">
+    <div class="container">
+      <div class="otw-header reveal-up">
+        <div class="otw-badge">
+          <span class="otw-pulse"></span>
+          Open to Work
+        </div>
+        <h2 class="section-title">Actively seeking roles in the following capacities</h2>
+      </div>
+    </div>
+    <div class="marquee-outer reveal-up" style="--d:100ms">
+      <div class="marquee-track">
+        <span class="chip">Full Stack Developer</span>
+        <span class="chip">Python Developer</span>
+        <span class="chip">ML Engineer</span>
+        <span class="chip">Backend Developer</span>
+        <span class="chip">Frontend Developer</span>
+        <span class="chip">AI Developer</span>
+        <span class="chip">Data Science Engineer</span>
+        <span class="chip">Django Developer</span>
+        <span class="chip">FastAPI Developer</span>
+        <span class="chip">Software Engineer</span>
+        <span class="chip">REST API Developer</span>
+        <span class="chip">Web Developer</span>
+        <span class="chip">AI Workflow Developer</span>
+        <span class="chip">Data Analyst</span>
+        <span class="chip">React Developer</span>
+        <span class="chip">Node.js Developer</span>
+        <span class="chip">Applied ML Engineer</span>
+        <span class="chip">Product Developer</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="chip">Full Stack Developer</span>
+        <span class="chip">Python Developer</span>
+        <span class="chip">ML Engineer</span>
+        <span class="chip">Backend Developer</span>
+        <span class="chip">Frontend Developer</span>
+        <span class="chip">AI Developer</span>
+        <span class="chip">Data Science Engineer</span>
+        <span class="chip">Django Developer</span>
+        <span class="chip">FastAPI Developer</span>
+        <span class="chip">Software Engineer</span>
+        <span class="chip">REST API Developer</span>
+        <span class="chip">Web Developer</span>
+        <span class="chip">AI Workflow Developer</span>
+        <span class="chip">Data Analyst</span>
+        <span class="chip">React Developer</span>
+        <span class="chip">Node.js Developer</span>
+        <span class="chip">Applied ML Engineer</span>
+        <span class="chip">Product Developer</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section bg-alt" id="experience">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div class="section-label">Professional Experience</div>
+        <h2 class="section-title">Where I've Worked</h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="exp-timeline">
+
+        <div class="exp-item reveal-up" style="--d:0ms">
+          <div class="exp-meta">
+            <div class="exp-period">Mar 2026 – Jun 2026</div>
+            <div class="exp-location">Bangalore, Karnataka</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-company-row">
+              <span class="exp-company">Besant Technology</span>
+              <span class="exp-type">Internship</span>
+            </div>
+            <div class="exp-role">Python Full-Stack Developer Intern</div>
+            <ul class="exp-bullets">
+              <li>Developed responsive and user-friendly web applications using modern full-stack development technologies.</li>
+              <li>Integrated backend services, APIs, and databases to enhance application functionality and performance.</li>
+              <li>Worked with n8n, WordPress, and Contabo for workflow automation, deployment, and scalable web solutions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item reveal-up" style="--d:80ms">
+          <div class="exp-meta">
+            <div class="exp-period">Feb 2025 – Aug 2025</div>
+            <div class="exp-location">Mysuru, Karnataka</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-company-row">
+              <span class="exp-company">IVIS Labs</span>
+              <span class="exp-type">Internship</span>
+            </div>
+            <div class="exp-role">Machine Learning &amp; Data Science Intern</div>
+            <ul class="exp-bullets">
+              <li>Worked on Machine Learning and Data Science projects using Python and modern AI/ML tools.</li>
+              <li>Performed data preprocessing, feature engineering, and model evaluation for data-driven applications.</li>
+              <li>Developed and optimized ML workflows to improve system efficiency, accuracy, and performance.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item reveal-up" style="--d:160ms">
+          <div class="exp-meta">
+            <div class="exp-period">Sep 2023 – Nov 2023</div>
+            <div class="exp-location">Remote</div>
+          </div>
+          <div class="exp-body">
+            <div class="exp-company-row">
+              <span class="exp-company">SOARX</span>
+              <span class="exp-type">Internship</span>
+            </div>
+            <div class="exp-role">Business Development Intern</div>
+            <ul class="exp-bullets">
+              <li>Gained expertise in business development within a fast-paced startup environment.</li>
+              <li>Identified new business opportunities and created client proposals, driving company growth.</li>
+              <li>Refined outreach strategies with sales and marketing teams, increasing qualified leads by 15%.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK / PROJECTS -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">Selected Work</h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="work-grid">
+
+        <article class="work-card work-card--wide reveal-up" style="--d:0ms">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1400&q=80" alt="Where is My Bus – ML Bus Arrival Prediction" loading="lazy">
+          </div>
+          <div class="work-info">
+            <div class="work-tags">
+              <span>Machine Learning</span><span>Python</span><span>Web Platform</span><span>Predictive Analytics</span>
+            </div>
+            <h3 class="work-title">Where is My Bus</h3>
+            <p class="work-desc">ML-based bus arrival prediction website using historical delay patterns and scheduled transport data. Features smart notifications, mobile-responsive design, and scalable public transport analytics — without relying on live GPS.</p>
+          </div>
+          <div class="work-period">Apr 2026 – Present</div>
+        </article>
+
+        <article class="work-card reveal-up" style="--d:80ms">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=80" alt="IntelliLearn – AI Personalized Education Platform" loading="lazy">
+          </div>
+          <div class="work-info">
+            <div class="work-tags">
+              <span>Full Stack</span><span>AI Tutor</span><span>REST APIs</span>
+            </div>
+            <h3 class="work-title">IntelliLearn</h3>
+            <p class="work-desc">AI-powered education platform with personalized learning paths, role-based dashboards, progress tracking, and an AI tutor for learning assistance and content generation.</p>
+          </div>
+          <div class="work-period">Jan 2026 – Feb 2026</div>
+        </article>
+
+        <article class="work-card reveal-up" style="--d:160ms">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="CareerPath AI – Career Recommendation System" loading="lazy">
+          </div>
+          <div class="work-info">
+            <div class="work-tags">
+              <span>ML Recommendation</span><span>Full Stack</span><span>REST APIs</span>
+            </div>
+            <h3 class="work-title">CareerPath AI</h3>
+            <p class="work-desc">Intelligent career recommendation platform analyzing user skills, interests, and learning preferences. Features ML-based guidance, skill analysis dashboards, and personalized career path suggestions.</p>
+          </div>
+          <div class="work-period">Dec 2025 – Jan 2026</div>
+        </article>
+
+        <article class="work-card work-card--wide reveal-up" style="--d:0ms">
+          <div class="work-img-wrap">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=80" alt="Smile Bright Dental – AI Voice Receptionist" loading="lazy">
+          </div>
+          <div class="work-info">
+            <div class="work-tags">
+              <span>Google Gemini</span><span>Deepgram STT</span><span>LiveKit</span><span>FastAPI</span><span>PostgreSQL</span>
+            </div>
+            <h3 class="work-title">Smile Bright Dental — Sophie</h3>
+            <p class="work-desc">AI-powered voice agent for dental clinics automating appointment booking, insurance verification, and patient support via real-time voice conversations. Built with noise cancellation, context management, and natural barge-in support for human-like interactions.</p>
+          </div>
+          <div class="work-period">Apr 2025 – May 2025</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section bg-alt" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left reveal-left">
+          <div class="section-label">Contact</div>
+          <h2 class="section-title">Start a Conversation</h2>
+          <div class="title-rule"></div>
+          <p class="contact-intro">
+            Open to full-stack development roles, ML engineering opportunities, and collaborative software projects. Reach out through any of the channels below.
+          </p>
+          <div class="contact-channels">
+            <div class="channel">
+              <div class="channel-label">Email</div>
+              <a href="mailto:firdosbanu350@gmail.com" class="channel-value">firdosbanu350@gmail.com</a>
+            </div>
+            <div class="channel">
+              <div class="channel-label">LinkedIn</div>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="channel-value">linkedin.com/in/firdosbanu</a>
+            </div>
+            <div class="channel">
+              <div class="channel-label">Location</div>
+              <span class="channel-value">Mysuru, Karnataka, India</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal-right">
+          <div class="contact-card">
+            <div class="contact-card-label">Current Status</div>
+            <div class="contact-status-row">
+              <span class="status-dot"></span>
+              <span class="status-text">Available for opportunities</span>
+            </div>
+            <div class="contact-detail-list">
+              <div class="contact-detail-item">
+                <div class="cd-key">Role Preference</div>
+                <div class="cd-val">Full-time / Internship / Contract</div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="cd-key">Domain</div>
+                <div class="cd-val">Full Stack Development, ML Engineering</div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="cd-key">Education</div>
+                <div class="cd-val">B.E. CS &amp; Design — Expected 2026</div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="cd-key">Work Mode</div>
+                <div class="cd-val">Remote or On-site</div>
+              </div>
+            </div>
+            <button onclick="openMailModal()" class="contact-cta-btn">Send an Email</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL MODAL -->
+  <div class="mail-backdrop" id="mailBackdrop" onclick="closeMailModal()"></div>
+  <div class="mail-modal" id="mailModal" role="dialog" aria-modal="true" aria-label="Send an email">
+    <button class="mail-modal-close" onclick="closeMailModal()" aria-label="Close">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="mail-modal-label">Get in Touch</div>
+    <h3 class="mail-modal-title">Send a message</h3>
+    <p class="mail-modal-sub">Copy the address below or open Gmail directly.</p>
+    <div class="mail-address-row">
+      <span class="mail-address-text" id="emailText">firdosbanu350@gmail.com</span>
+      <button class="mail-copy-btn" id="copyBtn" onclick="copyEmail()" aria-label="Copy email">
+        <svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span id="copyLabel">Copy</span>
+      </button>
+    </div>
+    <div class="mail-modal-actions">
+      <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=firdosbanu350@gmail.com&su=Hello%20Firdos" target="_blank" rel="noopener" class="mail-gmail-btn">Open in Gmail</a>
+      <a href="mailto:firdosbanu350@gmail.com?subject=Hello%20Firdos" class="mail-default-btn">Open Mail App</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-name">Firdos Banu</span>
+      <span class="footer-copy">2026. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script>
+    /* ── THEME ── */
+    const html = document.documentElement;
+    const themeBtn = document.getElementById('themeToggle');
+    if (localStorage.getItem('theme') === 'dark') html.dataset.theme = 'dark';
+    themeBtn.addEventListener('click', () => {
+      const dark = html.dataset.theme === 'dark';
+      dark ? delete html.dataset.theme : (html.dataset.theme = 'dark');
+      localStorage.setItem('theme', dark ? 'light' : 'dark');
+    });
+
+    /* ── MOBILE MENU ── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    document.querySelectorAll('.mob-link').forEach(l => l.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }));
+
+    /* ── NAV SCROLL STYLE ── */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    /* ── SCROLL REVEAL ── */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const el = e.target;
+          const delay = el.style.getPropertyValue('--d') || '0ms';
+          setTimeout(() => el.classList.add('in-view'), parseInt(delay));
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.10 });
+
+    document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => io.observe(el));
+
+    /* ── HERO FADE-UP on load ── */
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.fade-up').forEach(el => {
+        const delay = el.style.getPropertyValue('--d') || '0ms';
+        setTimeout(() => el.classList.add('in-view'), 200 + parseInt(delay));
+      });
+    });
+
+    /* ── ACTIVE NAV LINK ── */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 120) current = s.id;
+      });
+      navLinks.forEach(l => {
+        l.classList.toggle('active', l.dataset.section === current);
+      });
+    });
+
+    /* ── EMAIL MODAL ── */
+    function openMailModal() {
+      document.getElementById('mailModal').classList.add('open');
+      document.getElementById('mailBackdrop').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMailModal() {
+      document.getElementById('mailModal').classList.remove('open');
+      document.getElementById('mailBackdrop').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function copyEmail() {
+      navigator.clipboard.writeText('firdosbanu350@gmail.com').then(() => {
+        const lbl = document.getElementById('copyLabel');
+        lbl.textContent = 'Copied!';
+        setTimeout(() => lbl.textContent = 'Copy', 2000);
+      });
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMailModal(); });
+  </script>
+
+</body>
+</html>
